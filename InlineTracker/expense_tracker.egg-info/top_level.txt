@@ -1,4 +1,0 @@
-cli
-db
-model
-seed_data
