@@ -26,3 +26,6 @@ dist/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# VS Code settings
+.vscode/
